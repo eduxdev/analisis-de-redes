@@ -1,0 +1,48 @@
+# Entorno virtual de Python
+venv/
+env/
+ENV/
+.venv
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Archivos de configuracion del entorno
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos temporales de Windows
+$RECYCLE.BIN/
+
+# Archivos grandes de captura (opcional - comenta si quieres subirlos)
+# captura_red_dia1.csv
+# captura_red_dia2.csv
+# captura_red_dia3.csv
+# captura_red_completa.csv
+
+# Graficos generados (opcional - comenta si quieres subirlos)
+# graficos/
+
+# Reportes generados
+REPORTE_*.txt
